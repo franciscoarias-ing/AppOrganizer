@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_widget_panel"
+    android:padding="6dp">
+
+    <LinearLayout
+        android:id="@+id/widgetHeaderContainer"
+        android:layout_width="match_parent"
+        android:layout_height="34dp"
+        android:background="@drawable/bg_widget_header"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="8dp"
+        android:paddingEnd="6dp"
+        android:layout_marginBottom="5dp">
+
+        <ImageView
+            android:id="@+id/widgetHeaderIcon"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/ic_action_all_apps"
+            android:tint="#E5E7EB" />
+
+        <TextView
+            android:id="@+id/widgetHeader"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:paddingStart="7dp"
+            android:text="Categoría"
+            android:textColor="#F8FAFC"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/widgetHeaderBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="22dp"
+            android:background="@drawable/bg_widget_badge"
+            android:gravity="center"
+            android:minWidth="30dp"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:text="0"
+            android:textColor="#CBD5E1"
+            android:textSize="9sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/widgetEmptyState"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="Sin apps"
+        android:textColor="#CBD5E1"
+        android:textSize="10sp"
+        android:visibility="gone" />
+
+    <ListView
+        android:id="@+id/widgetCategoryList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:cacheColorHint="#00000000"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="3dp"
+        android:fadingEdgeLength="8dp"
+        android:scrollbars="none" />
+
+</LinearLayout>
